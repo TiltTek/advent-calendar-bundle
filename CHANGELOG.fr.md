@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=d6fdc50043b2ea72649f366140615d9dbdff24dfc1cc15e6b26d8ca2ece9df6f -->
+<!-- phil-dev source-sha256=cfb2a2a990b83261233f60f9db916f0037b795d7f4a26b0a5d8bc8dac62e6dd6 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,19 @@
 Tous les changements notables de `tilttek/advent-calendar-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-18
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/ux-kit-bundle`, le nouveau nom de `phil/ux-kit`, que les suggestions
+  nomment aussi.
+
+### Corrigé
+
+- Chaque réponse à une ouverture porte `Vary: Accept`, puisque le contrôleur choisit entre HTML et JSON d'après cet
+  en-tête : un cache partagé ne sert plus l'un à une requête qui demandait l'autre. La redirection après une ouverture
+  sans script est aussi privée et jamais stockée.
 
 ## 0.1.3-alpha - 2026-12-16
 
