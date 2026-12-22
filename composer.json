@@ -36,14 +36,15 @@
         "symfony/routing": "^8.2.2",
         "symfony/security-csrf": "^8.2",
         "symfony/service-contracts": "^3.8",
-        "tilttek/advent-calendar": "^0.2@dev",
-        "twig/twig": "^3.31.1"
+        "tilttek/advent-calendar": "^0.3@dev",
+        "twig/twig": "^3.32.1"
     },
     "require-dev": {
         "doctrine/doctrine-bundle": "^3.4",
         "doctrine/orm": "^3.8",
+        "phil/dev-tools": "^0.9@alpha",
         "phil/privacy-bundle": "^0.6@dev",
-        "phil/ux-kit-bundle": "^0.9@dev",
+        "phil/ux-kit-bundle": "^0.10@dev",
         "phpunit/phpunit": "^13.4",
         "symfony/browser-kit": "^8.2.2",
         "symfony/clock": "^8.2",
@@ -79,7 +80,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }
