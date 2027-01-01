@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=9800085db92e6489d8e4a25f27bbc15f63cd7337071b15a7e47196a02278b071 -->
+<!-- phil-dev source-sha256=49ec151ea241470f8ac610153d902389254e64049bb9a35ceae005ceed47de86 -->
 # Installation
 
 ```sh
@@ -71,7 +71,11 @@ remplit son bloc `body`. Il est construit avec les recettes `Card`, `Badge`, `Bu
 comme le kit PHIL UX, et avec sa `Celebration` quand la célébration est activée :
 
 ```sh
-php bin/console ux:install card badge button alert celebration --kit=phil
+composer require symfony/http-client
+composer require --dev symfony/ux-toolkit
+for recipe in card badge button alert celebration; do
+    php bin/console ux:install $recipe --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle
+done
 ```
 
 Le contrôleur Stimulus est fourni dans `assets/` ; avec le StimulusBundle de Symfony UX et AssetMapper ou Webpack

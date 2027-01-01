@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=d34483e8b2b9f1eaa866f6d40365cab350fbf8bb9359302bb42e55cad1be8947 -->
+<!-- phil-dev source-sha256=ffd19781db941708d719a500dee67e3c6c294b8aa6df31c0014a2bd686cd3ab3 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,23 @@
 Tous les changements notables de `tilttek/advent-calendar-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.4.0-alpha - 2027-01-01
+
+### Modifié
+
+- **Rupture :** `CalendarType` travaille sur un `CalendarData`, et non plus sur le `CalendarRecord` : un formulaire
+  refusé changeait l'enregistrement, que tout `flush()` suivant de la requête gardait. Créez le formulaire avec
+  `CalendarData::of($record)`, puis appelez `applyTo($record)`, ou `toRecord()` pour un nouveau calendrier.
+
+### Corrigé
+
+- La documentation installe les recettes du kit une à la fois, depuis l'adresse du kit PHIL UX, et dit que
+  `symfony/http-client` est nécessaire : sa commande en nommait plusieurs et un kit que le Toolkit ne connaît pas, ce que
+  `ux:install` refuse.
+- Avec JavaScript, le refus d'ouvrir une case est annoncé dans la langue de la page, avec le jour où elle s'ouvre ou
+  s'est fermée : il était en anglais, avec l'identifiant du calendrier. Un script à vous qui lisait le texte de `error`
+  lit plutôt `state`. `symfony/translation-contracts` et `tilttek/advent-calendar` 0.3.1 sont maintenant exigés.
 
 ## 0.3.0-alpha - 2026-12-29
 
